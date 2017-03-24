@@ -21,6 +21,6 @@ password    = blah
 datafolder  = /full/path/to/your/data/folder
 proposals   = LCO2016B-109
 ```
-Do not use "~" or "$HOME" etc in the file.
+Do not use "~" or "$HOME" etc. in the paths.  Do not use spaces either.
 
 3. photometry: https://github.com/kbarbary/sep/blob/master/docs/tutorial.ipynb
