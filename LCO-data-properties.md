@@ -13,3 +13,5 @@ File format:
 Each file includes three extensions: the reduced image, the catalog of sources (CAT) detected by SEP in a FITS binary table, and the bad pixel mask (BPM) in an array. The catalog lists the pixel positions (X, Y), semi-major and semi-minor axes (A, B), positions angles (THETA), fluxes and errors (FLUX, FLUXERR) of each source.
 
 API documentation is available here: https://developers.lco.global/pages/archive.html
+
+We are limited to 5000 requests a day. Searches and downloads count as individual requests.
