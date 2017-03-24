@@ -8,11 +8,19 @@ This creates a sandboxed area for us to play in, probably located in `$HOME/.vir
 
 The remainder of the installation will be from within the sandbox.
 
-2. https://github.com/nespinoza/lcogtDD/
+2. Install required libraries:
 ```
 pip install requests
 pip install numpy
 ```
 
+3. Create download configuration file `$HOME/.config/41p-lco/userdata.dat`:
+```
+username    = your@email
+password    = blah
+datafolder  = /full/path/to/your/data/folder
+proposals   = LCO2016B-109
+```
+Do not use "~" or "$HOME" etc in the file.
 
 3. photometry: https://github.com/kbarbary/sep/blob/master/docs/tutorial.ipynb
