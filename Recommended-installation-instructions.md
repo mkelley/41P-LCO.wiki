@@ -1,6 +1,18 @@
-1. Install virtualenvwrapper.
+1. Install and setup virtualenvwrapper.
 http://docs.python-guide.org/en/latest/dev/virtualenvs/
+```
+source /usr/local/bin/virtualenvwrapper.sh
+mkvirtualenv -p /usr/local/bin/python3 41p-lco
+```
+This creates a sandboxed area for us to play in, probably located in `$HOME/.virtalenvs/`.  To enter the sandbox `workon 41p-lco`.
+
+The remainder of the installation will be from within the sandbox.
 
 2. https://github.com/nespinoza/lcogtDD/
+```
+pip install requests
+pip install numpy
+```
+
 
 3. photometry: https://github.com/kbarbary/sep/blob/master/docs/tutorial.ipynb
