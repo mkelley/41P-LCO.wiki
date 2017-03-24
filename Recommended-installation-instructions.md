@@ -24,4 +24,8 @@ proposals   = LCO2016B-109
 ```
 Do not use "~" or "$HOME" etc. in the paths.  Do not use spaces either.
 
-3. photometry: https://github.com/kbarbary/sep/blob/master/docs/tutorial.ipynb
+3. install cfitsio package to uncompress LCO files
+https://heasarc.gsfc.nasa.gov/fitsio/fitsio_macosx.html
+
+4. photometry: SEP package
+https://github.com/kbarbary/sep/blob/master/docs/tutorial.ipynb
