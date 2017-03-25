@@ -13,6 +13,8 @@ The remainder of the installation will be from within the sandbox.
 pip install requests
 pip install numpy
 pip install astropy
+pip install astroquery
+pip install callhorizons
 ```
 
 3. Create download configuration file `$HOME/.config/41p-lco/userdata.dat`:
