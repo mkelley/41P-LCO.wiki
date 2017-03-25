@@ -17,14 +17,15 @@ pip install astroquery
 pip install callhorizons
 ```
 
-3. Create download configuration file `$HOME/.config/41p-lco/userdata.dat`:
+3. Download or clone the 41P-LCO package.
+
+3. Configure `tgk-sync.py`.  Assuming you are on a unix-like system:
 ```
-username    = your@email
-password    = blah
-datafolder  = /full/path/to/your/data/folder
-proposals   = LCO2016B-109
+mkdir ~/.config/41p-lco
+cd 41P-LCO/bin
+python3 tgk-sync.py --show-defaults > ~/.config/41p-lco/sync.cfg
 ```
-Do not use "~" or "$HOME" etc. in the paths.  Do not use spaces either.
+Then edit the new file and set your default parameters.
 
 3. install cfitsio package to uncompress LCO files
 https://heasarc.gsfc.nasa.gov/fitsio/fitsio_macosx.html
