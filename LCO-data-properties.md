@@ -21,7 +21,7 @@ LCO data are compressed (*.fz). Python scripts and DS9 can work with this. For I
 
 How to install CFITSIO on Mac OS X
 
-By default, the CFITSIO library will install as a "Universal Binary" (i.e. 32- and 64-bit compatible) under Mac OS X when built in the standard ("GNU-like") way, i.e.:
+Get cfitsio_latest.tar.gz from https://heasarc.gsfc.nasa.gov/fitsio/fitsio_macosx.html , then:
 
   $ tar xzf cfitsio_latest.tar.gz
 
