@@ -35,7 +35,7 @@ Get cfitsio_latest.tar.gz from https://heasarc.gsfc.nasa.gov/fitsio/fitsio_macos
 
 $ make funpack
 
-$ make pack
+$ make fpack
 
 You can now extract the files using
 
