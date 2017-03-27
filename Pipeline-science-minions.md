@@ -20,4 +20,4 @@ Minions are the workers that together produce our science.  These are essentiall
     * Outburst detection.
     * MPC-formatted astrometry.
 
-See the [TGKScience project page](../../projects/3) for the to-do list and progress.
+See the [TGKScience project page](/mkelley/41P-LCO/projects/3) for the to-do list and progress.
