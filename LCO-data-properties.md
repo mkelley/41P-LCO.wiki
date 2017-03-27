@@ -26,7 +26,7 @@ Get cfitsio_latest.tar.gz from [https://heasarc.gsfc.nasa.gov/fitsio/fitsio_maco
 
 You can now extract the files using
 
-$ funpack filename.fits.fz
+    funpack filename.fits.fz
 
 **API documentation** is available here: [https://developers.lco.global/pages/archive.html](https://developers.lco.global/pages/archive.html)
 
