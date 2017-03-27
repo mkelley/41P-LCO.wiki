@@ -1,4 +1,4 @@
-LCO archive documentation is available [https://lco.global/documentation/archive-documentation/](at https://lco.global/documentation/archive-documentation/)
+LCO archive documentation is available at [https://lco.global/documentation/archive-documentation/](https://lco.global/documentation/archive-documentation/)
 
 **File name:**
 The file name structure is: (site)(tel)-(instr)-YYYYMMDD-(frame)-(type)(red.level).fits
