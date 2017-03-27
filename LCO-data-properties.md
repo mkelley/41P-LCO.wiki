@@ -12,7 +12,7 @@ e91 - final calibrated data, available at the end of the night.
 time: YYYYMMDD: **local** date at start of night
 
 **File format:**
-Each file includes three extensions: the reduced image, the catalog of sources (CAT) detected by SEP in a FITS binary table, and the bad pixel mask (BPM) in an array. The catalog lists the pixel positions (X, Y), semi-major and semi-minor axes (A, B), positions angles (THETA), fluxes and errors (FLUX, FLUXERR) of each source.
+Each file includes three extensions: the reduced image, the catalog of sources (CAT) detected by the [SEP photometry routine](https://sep.readthedocs.io/en/v1.0.x/) in a FITS binary table, and the bad pixel mask (BPM) in an array. The catalog lists the pixel positions (X, Y), semi-major and semi-minor axes (A, B), positions angles (THETA), fluxes and errors (FLUX, FLUXERR) of each source.
 
 LCO data are compressed (*.fz). Python scripts and DS9 can work with this. For IDL, you will need to decompress the files first. To nstall CFITSIO:
 
