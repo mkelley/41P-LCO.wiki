@@ -1,3 +1,5 @@
+The LCO data can be accessed through the [LCO Observing Portal](https://lco.global/observe/). Co-investigators can get access by registering at [LCO](https://lco.global/observe/auth/accounts/register/), then send an email to Dennis Bodewits (mailto: dennis@astro.umd.edu).
+
 LCO archive documentation is available at [https://lco.global/documentation/archive-documentation/](https://lco.global/documentation/archive-documentation/)
 
 **File name:**
@@ -31,6 +33,4 @@ You can now extract the files using
 **API documentation** is available here: [https://developers.lco.global/pages/archive.html](https://developers.lco.global/pages/archive.html)
 
 We are limited to 5000 requests a day. Searches and downloads count as individual requests.
-
-
 
