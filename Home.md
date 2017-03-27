@@ -1,13 +1,13 @@
 Welcome to the 41P-LCO wiki!
 
 # The Observations
-* [Observing plan](../Observing-plan)
+* [Observing plan](/mkelley/41P-LCO/wiki/Observing-plan)
 
 # The Data
-* [LCO data properties](../LCO-data-properties)
+* [LCO data properties](/mkelley/41P-LCO/wiki/LCO-data-properties)
 
 # The Pipeline
-* [Installation instructions](../Pipeline-installation)
+* [Installation instructions](/mkelley/41P-LCO/wiki/Pipeline-installation)
 * Sync
 * Science
-    + [Minions](../Pipeline-science-minions)
+    + [Minions](/mkelley/41P-LCO/wiki/Pipeline-science-minions)
