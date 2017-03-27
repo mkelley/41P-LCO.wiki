@@ -1,4 +1,4 @@
-The LCO data can be accessed through the [LCO Observing Portal](https://lco.global/observe/). Co-investigators can get access by registering at [LCO](https://lco.global/observe/auth/accounts/register/), then send an email to Dennis Bodewits (mailto: dennis@astro.umd.edu).
+The LCO data can be accessed through the [LCO Observing Portal](https://lco.global/observe/). Co-investigators can get access by registering at [LCO](https://lco.global/observe/auth/accounts/register/), then send an email to Dennis Bodewits (dennis@astro.umd.edu).
 
 LCO archive documentation is available at [https://lco.global/documentation/archive-documentation/](https://lco.global/documentation/archive-documentation/)
 
