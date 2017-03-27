@@ -10,4 +10,4 @@ Welcome to the 41P-LCO wiki!
 * [Installation instructions](../Pipeline-installation)
 * Sync
 * Science
-** [Science Minions](../Pipeline-science-minions)
+    + [Minions](../Pipeline-science-minions)
