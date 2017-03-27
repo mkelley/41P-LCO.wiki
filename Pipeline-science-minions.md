@@ -27,5 +27,5 @@ See the [TGKScience project page](/mkelley/41P-LCO/projects/3) for the to-do lis
 
 ## How to write a minion
 * The best minions are small and focused on a particular product.
-* The science pipeline is written in Python 3.  Refer to MSK for details which are still to be defined.
+* The science pipeline is written in Python 3.  Refer to MSK for details.
 * As an alternative to Python 3 code, write in whatever language.  The clearer (comments!) the better.  The more complete, the better.
