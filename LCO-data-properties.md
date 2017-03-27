@@ -2,6 +2,10 @@ The LCO data can be accessed through the [LCO Observing Portal](https://lco.glob
 
 LCO archive documentation is available at [https://lco.global/documentation/archive-documentation/](https://lco.global/documentation/archive-documentation/)
 
+**API documentation** is available here: [https://developers.lco.global/pages/archive.html](https://developers.lco.global/pages/archive.html)
+
+Every registered user is limited to 5000 requests a day. Searches and downloads count as individual requests.
+
 **File name:**
 The file name structure is: (site)(tel)-(instr)-YYYYMMDD-(frame)-(type)(red.level).fits
 
@@ -30,7 +34,4 @@ You can now extract the files using
 
     funpack filename.fits.fz
 
-**API documentation** is available here: [https://developers.lco.global/pages/archive.html](https://developers.lco.global/pages/archive.html)
-
-We are limited to 5000 requests a day. Searches and downloads count as individual requests.
 
