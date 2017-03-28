@@ -10,26 +10,22 @@
 
 1. Install required libraries:
 
-        pip install requests
-        pip install numpy
-        pip install astropy
-        pip install astroquery
-        pip install callhorizons
+        pip install numpy astropy astropquery requests callhorizons
 
-1. Download or clone the 41P-LCO package.
+1. Download or clone the 41P-LCO package.  Install:
 
-2. Configure `tgk-sync.py`.  Assuming you are on a unix-like system:
+        python3 setup.py install
+
+1. Configure the 41P-LCO package.  Assuming you are on a unix-like system:
 
         mkdir ~/.config/41p-lco
         cd 41P-LCO/bin
+        tgk-sync --show-defaults > ~/.config/41p-lco/config.json
 
-3. Generate an example input file called `sync.cfg`:  
-         python3 tgk-sync.py --show-defaults > ~/.config/41p-lco/sync.cfg
+1. Edit the config file `~/.config/41p-lco/config.json` and set your login credentials, target folders, etc.
 
-4. Then edit the config file `~/.config/41p-lco/config.json` and set your login credentials, target folders, etc.
-
-5. Install cfitsio package to uncompress LCO files
+1. Install cfitsio package to uncompress LCO files
     https://heasarc.gsfc.nasa.gov/fitsio/fitsio_macosx.html
 
-6. photometry: SEP package
+1. photometry: SEP package???
     https://github.com/kbarbary/sep/blob/master/docs/tutorial.ipynb
