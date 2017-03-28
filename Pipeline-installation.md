@@ -24,7 +24,7 @@
         cd 41P-LCO/bin
         python3 tgk-sync.py --show-defaults > ~/.config/41p-lco/sync.cfg
 
-    Then edit the new file and set your default parameters.
+    Then edit the new config file and set your default parameters.
 
 3. install cfitsio package to uncompress LCO files
     https://heasarc.gsfc.nasa.gov/fitsio/fitsio_macosx.html
