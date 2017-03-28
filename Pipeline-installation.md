@@ -18,16 +18,18 @@
 
 1. Download or clone the 41P-LCO package.
 
-1. Configure `tgk-sync.py`.  Assuming you are on a unix-like system:
+2. Configure `tgk-sync.py`.  Assuming you are on a unix-like system:
 
         mkdir ~/.config/41p-lco
         cd 41P-LCO/bin
+
+3. Generate an example input file called 'sync.cfg':
         python3 tgk-sync.py --show-defaults > ~/.config/41p-lco/sync.cfg
 
-    Then edit the new config file and set your default parameters.
+4. Then edit the config file '~/.config/41p-lco/config.json' and set your login credentials, target folders, etc.
 
-3. install cfitsio package to uncompress LCO files
+5. Install cfitsio package to uncompress LCO files
     https://heasarc.gsfc.nasa.gov/fitsio/fitsio_macosx.html
 
-4. photometry: SEP package
+6. photometry: SEP package
     https://github.com/kbarbary/sep/blob/master/docs/tutorial.ipynb
