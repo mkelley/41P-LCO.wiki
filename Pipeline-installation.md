@@ -23,10 +23,10 @@
         mkdir ~/.config/41p-lco
         cd 41P-LCO/bin
 
-3. Generate an example input file called 'sync.cfg':
+3. Generate an example input file called `sync.cfg':
         python3 tgk-sync.py --show-defaults > ~/.config/41p-lco/sync.cfg
 
-4. Then edit the config file '~/.config/41p-lco/config.json' and set your login credentials, target folders, etc.
+4. Then edit the config file `~/.config/41p-lco/config.json' and set your login credentials, target folders, etc.
 
 5. Install cfitsio package to uncompress LCO files
     https://heasarc.gsfc.nasa.gov/fitsio/fitsio_macosx.html
