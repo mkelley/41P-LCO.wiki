@@ -2,7 +2,7 @@ Minions are the workers that together produce our science.  These are essentiall
 
 * Potential minion inputs.  Each item defines a class, one or more classes are passed to a minion.
     * Observation metadata:
-        * Time (UTC), exposure time, filter name, and all other FITS header keys.
+        * Time (UTC), exposure time, filter name, and all other useful FITS header keys.
         * JPL/HORIZONS predicted location.
         * JPL/HORIZONS geometry: rh, Δ, phase, sun angle, velocity angle, etc.
     * Image: a single calibrated data frame.
