@@ -8,9 +8,11 @@
 
     The remainder of the installation will be from within the sandbox.
 
+    If you normally set your `$PYTHONPATH` environment variable, you may want to have it removed when starting the virtualenv.  Add `unset PYTHONPATH` near the bottom of the `$HOME/.virtalenvs/41p-lco/bin/activate` script.
+
 1. Install required libraries:
 
-        pip install numpy astropy requests callhorizons matplotlib
+        pip install numpy astropy requests callhorizons matplotlib pyyaml
 
 1. Download or clone the 41P-LCO package.  Install:
 
@@ -24,7 +26,7 @@
 
 1. Edit the config file `~/.config/41p-lco/config.json` and set your login credentials, target folders, etc.
 
-1. Install cfitsio package to uncompress LCO files
+1. Install cfitsio package if you want to uncompress LCO files outside of the pipeline
     https://heasarc.gsfc.nasa.gov/fitsio/fitsio_macosx.html
 
 1. photometry: SEP package???
