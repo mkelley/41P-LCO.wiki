@@ -10,7 +10,7 @@
 
 1. Install required libraries:
 
-        pip install numpy astropy astropquery requests callhorizons matplotlib
+        pip install numpy astropy requests callhorizons matplotlib
 
 1. Download or clone the 41P-LCO package.  Install:
 
