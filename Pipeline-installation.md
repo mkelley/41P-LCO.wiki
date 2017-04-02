@@ -1,5 +1,4 @@
-1. Install and setup virtualenvwrapper.
-    http://docs.python-guide.org/en/latest/dev/virtualenvs/ and configure https://virtualenvwrapper.readthedocs.io/en/latest/install.html#installation
+1. Install and setup [virtualenvwrapper](http://docs.python-guide.org/en/latest/dev/virtualenvs/#virtualenvwrapper) and configure:
 
         source /usr/local/bin/virtualenvwrapper.sh
         mkvirtualenv -p /usr/local/bin/python3 41p-lco
