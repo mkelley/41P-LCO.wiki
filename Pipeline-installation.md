@@ -20,7 +20,7 @@
 1. Configure the 41P-LCO package.  Assuming you are on a unix-like system:
 
         mkdir ~/.config/41p-lco
-        cd 41P-LCO/bin
+        cd 41P-LCO/scripts
         tgk-sync --show-defaults > ~/.config/41p-lco/config.json
 
 1. Edit the config file `~/.config/41p-lco/config.json` and set your login credentials, target folders, etc.
@@ -28,5 +28,3 @@
 1. Install cfitsio package if you want to uncompress LCO files outside of the pipeline
     https://heasarc.gsfc.nasa.gov/fitsio/fitsio_macosx.html
 
-1. photometry: SEP package???
-    https://github.com/kbarbary/sep/blob/master/docs/tutorial.ipynb
