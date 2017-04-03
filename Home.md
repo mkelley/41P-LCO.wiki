@@ -8,6 +8,5 @@ Welcome to the 41P-LCO wiki!
 
 # The Pipeline
 * [Installation instructions](/mkelley/41P-LCO/wiki/Pipeline-installation)
-* Sync
-* Science
-    + [Minions](/mkelley/41P-LCO/wiki/Pipeline-science-minions)
+* [Sync & Science](/mkelley/41P-LCO/wiki/Pipeline-sync-and-science)
+    + [Science Minions](/mkelley/41P-LCO/wiki/Pipeline-science-minions)
