@@ -15,3 +15,4 @@ Every >5 min, the science pipeline is run on the local archive.
         1. *PlotCometLoc*: Show the image (zscale and linear-log scale), marking the LCO object catalog positions, the JPL ephemeris position (using the LCO WCS), and the identified comet (plotcometloc/*png).
     1. *PlotCometPhot*: Plot calibrated comet photometry versus heliocentric distance (plotcometphot/*).
     1. *MegaTable*: Join all frame tables together into one rather large, but possibly convenient, table.
+1. Sync the updated science directory with the web.
