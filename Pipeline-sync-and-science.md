@@ -22,6 +22,9 @@ The default behavior is to search for any reduction level 11 or 91 data taken wi
     # Show all observations available in the archive, but do not download them:
     tgk-sync --start=2017-04-01 --no-download
 
+In continuous sync mode, the archive is checked every two hours for new files:
+
+    tgk-sync --continuous
 
 # Science
 Every >5 min, the science pipeline is run on the local archive.
