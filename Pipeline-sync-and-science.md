@@ -1,4 +1,4 @@
-# Sync
+# Configuration
 The configuration file is located at `$HOME/.config/41p-lco/config.json`:
 
     # show the default configuration file:
@@ -7,6 +7,7 @@ The configuration file is located at `$HOME/.config/41p-lco/config.json`:
     # show the current configuration:
     tgk-sync --show-config
 
+# Sync
 The default behavior is to search for any reduction level 11 or 91 data taken within the last day, and download new files to a local archive:
 
     # check archive for new observations within the past day, and download:
