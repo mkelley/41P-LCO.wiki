@@ -30,7 +30,7 @@ In continuous sync mode, the archive is checked every two hours for new files:
     tgk-sync --continuous
 
 # Science
-Run the science pipeline.
+## Pipeline summary
 1. Only the latest reduction level of the data is considered (i.e., 91 takes precedence over 11).
 1. A processing history log (processing-history.csv) is kept.  Any new frames or updated frames are processed.
     1. The observation log is updated (observation-log.csv).
@@ -46,8 +46,7 @@ Run the science pipeline.
         1. *MegaTable*: Join all frame tables together into one rather large, but possibly convenient, table.
 1. Sync the updated science directory with the web.
 
-Command-line summary:
-
+## Command-line summary
     # The default behavior is to run the science pipeline once:
     tgk-science
 
