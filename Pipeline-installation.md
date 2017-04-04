@@ -17,14 +17,20 @@
 
         python3 setup.py install
 
+   With the virtualenv setup, and the pipeline installed, the sync and science scripts can be run from anywhere on your system:
+
+        workon 41p-lco
+        tgk-sync --help
+        tgk-science --help
+        deactivate  # when done to unload the virtualenv
+
 1. Configure the 41P-LCO package.  Assuming you are on a unix-like system:
 
         mkdir ~/.config/41p-lco
-        cd 41P-LCO/scripts
         tgk-sync --show-defaults > ~/.config/41p-lco/config.json
 
 1. Edit the config file `~/.config/41p-lco/config.json` and set your login credentials, target folders, etc.
 
-1. Install cfitsio package if you want to uncompress LCO files outside of the pipeline
+1. Install cfitsio package if you want to uncompress LCO files outside of the pipeline.  For Mac users:
     https://heasarc.gsfc.nasa.gov/fitsio/fitsio_macosx.html
 
