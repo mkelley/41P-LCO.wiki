@@ -1,5 +1,26 @@
 # Sync
-Every two hours, check the LCO archive for new data.  Any reduction level 11 or 91 data is downloaded to a local archive.
+The configuration file is located at `$HOME/.config/41p-lco/config.json`:
+
+    # show the default configuration file:
+    tgk-sync --show-defaults
+
+    # show the current configuration:
+    tgk-sync --show-config
+
+The default behavior is to search for any reduction level 11 or 91 data taken within the last day, and download new files to a local archive:
+
+    # check archive for new observations within the past day, and download:
+    tgk-sync
+
+    # Search archive for all data taken since 2017-04-01:
+    tgk-sync --start=2017-04-01
+
+    # Search archive for all data taken between 2017-04-01 and 2017-04-04:
+    tgk-sync --start=2017-04-01 --end=2017-04-04
+
+    # Show all observations available in the archive, but do not download them:
+    tgk-sync --start=2017-04-01 --no-download
+
 
 # Science
 Every >5 min, the science pipeline is run on the local archive.
