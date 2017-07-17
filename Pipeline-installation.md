@@ -11,7 +11,7 @@
 
 1. Install required libraries:
 
-        pip install numpy scipy astropy photutils requests callhorizons matplotlib pyyaml
+        pip install numpy scipy astropy photutils requests callhorizons matplotlib pyyaml scikit-image
 
 1. Download or clone the 41P-LCO package.  Install:
 
